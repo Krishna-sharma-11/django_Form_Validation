@@ -1,0 +1,9 @@
+{% extends "reviews/base.html" %}
+
+{% block title %} Review Details  {% endblock%}
+
+{% block content %}
+<h1>{{review.user_name }}</h1>
+<p1>Rating:{{review.rating}}</p1></br>
+<p1>{{review.review_text}}</p1>
+{% endblock%}
