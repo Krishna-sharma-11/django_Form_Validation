@@ -6,4 +6,9 @@
 <h1>{{review.user_name }}</h1>
 <p1>Rating:{{review.rating}}</p1></br>
 <p1>{{review.review_text}}</p1>
+<form action ="/reviews/favorite" method ="POST">
+    {% csrf_token %}
+    <input type="hidden" name="review_id" value="{{review.id}}">
+    <button>favourite</button>
+</form>
 {% endblock%}
